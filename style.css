@@ -1,0 +1,63 @@
+@font-face {
+    font-family:'popin' ;
+    src: url("https://fonts.google.com/specimen/Poppins");
+}
+@font-face {
+    font-family: 'open sans';
+    src: url("https://fonts.google.com/specimen/Open+Sans");
+}
+body{
+    background-color: hsl(257, 40%, 49%);
+    background-image: url("images/bg-desktop.svg");
+    margin-left: 75px;
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 100px;
+}
+.text{
+    padding: 75px;
+    
+    width: 400px;
+}
+.text h2{
+    color: white;
+    font-family: 'popin';
+}
+.text p{
+    color: rgba(255, 255, 255, 0.645);
+    margin-bottom: 45px;
+    font-family: 'open sans';
+    font-weight: 400;
+}
+main span{
+    border: 1px solid white;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 1rem;background: white;
+    color:hsl(257, 40%, 49%) ;
+    border-radius: 40px;
+    margin-bottom: 50px;
+    cursor: pointer;
+    &:hover{
+        background-color: rgba(0, 255, 255, 0.581);
+    }
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row ;
+    justify-content: flex-end;
+    margin-right: 200px;
+}
+ul li img{
+    height: 40px;
+    margin-right: 10px;
+    border: 1px solid white;
+    padding: 3px;
+    border-radius: 50%;
+}
+
